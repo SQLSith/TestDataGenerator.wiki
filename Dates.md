@@ -1,5 +1,10 @@
 This collection of SQL artefacts can be used to randomly generate date values, either singularly or in batches of up to 10000 values.
 
+## Reference data.
+
+Bulk procedures described below generate values based on the values in **[Reference].[Number]**. This table can be populated by executing the procedure  **[Reference].[usp_Populate_Number]**. 
+
+
 ## Procedures and functions
 
 ### [SingleValue].[ufn_Get_Date]
