@@ -38,7 +38,7 @@ This procedure will return a random decimal value. The generated value is return
 | @MinDate| date| 0.01| Input |
 | @MaxDate| date| 99.99| Input |
 | @decimalPlaces | tinyint| 2 | Input |
-| @Date| date| None | Output|
+| @Number | decimal(18,10) | None | Output|
 
 Example usages:
 ```
