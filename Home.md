@@ -28,5 +28,5 @@ The following data items are included in the current build:
 | [Product](https://github.com/SQLSith/TestDataGenerator/wiki/Products) | Generates product name values based on table `[Reference].[Product]` |
 | [Size](https://github.com/SQLSith/TestDataGenerator/wiki/Size-Codes) | Generates product size values based on the table `[Reference].[Size]` |
 | [Street](https://github.com/SQLSith/TestDataGenerator/wiki/Street-Names) | Generates a street name value based on the table `[Reference].[Street]` |
-| Surname | Generates a surname value based on the table `[Reference].[Surname]` |
+| [Surname](https://github.com/SQLSith/TestDataGenerator/wiki/Surnames) | Generates a surname value based on the table `[Reference].[Surname]` |
 
