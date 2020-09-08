@@ -9,13 +9,13 @@ Bulk procedures described below generate values based on the values in **[Refere
 
 ### [SingleValue].[ufn_Get_number]
 
-This function will return a random number value. As a function; this method can be used to easily assign a value to an variable, or to update a field on a table. 
+This function will return a random integer value. As a function; this method can be used to easily assign a value to an variable, or to update a field on a table. 
 
 This function has the following input parameters:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
-| @MinValue  int | None |
+| @MinValue | int | None |
 | @MaxValue| int| None |
 
 Example usages:
@@ -30,11 +30,11 @@ Select	@Number
 
 ### [SingleValue].[usp_Get_number]
 
-This procedure will return a random number value. The generated value is returned via the output parameter @Number, and so can be captured in a variable or passed back to a calling application.
+This procedure will return a random integer value. The generated value is returned via the output parameter @Number, and so can be captured in a variable or passed back to a calling application.
 
 | Parameter| Data Type | Default Value | Direction |
 | --- | --- | --- | --- |
-| @MinValue  int | 1 | Input |
+| @MinValue | int | 1 | Input |
 | @MaxValue| int| 9 | Input |
 | @Number | int | None | Output|
 
@@ -50,11 +50,11 @@ Select	@Number
 
 ### [BulkValue].[usp_Get_number]
 
-This procedure will return up to 10000 random number values. This procedure has the following input parameter:
+This procedure will return up to 10000 random integer values. This procedure has the following input parameter:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
-| @MinValue  int | 1 | 
+| @MinValue | int | 1 | 
 | @MaxValue| int| 9 | 
 | @QuantityRequired | smallint | None |
 
