@@ -37,7 +37,7 @@ Select	@Colour
 
 ### [Fountain].[usp_Get_Colour]
 
-This procedure will return the next available colour value. This method, whilst not strictly random, ensures that values are evenly over time.  The generated value is returned via the output parameter @Colour, can be captured in a variable, or passed back to a calling application.
+This procedure will return the next available colour value. This method, whilst not strictly random, ensures that values are evenly allocated over time.  The generated value is returned via the output parameter @Colour, can be captured in a variable, or passed back to a calling application.
 
 Example usages:
 ```
