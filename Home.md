@@ -18,7 +18,7 @@ The following data items are included in the current build:
 | Data Item | Description |
 | --- | --- |
 | [Colour](https://github.com/SQLSith/TestDataGenerator/wiki/Colours) | Generates colour values based on the table `[Reference].[Colour]`. |
-| Date | Generates date values generated within a range specified through the `@MinDate` and `@MaxDate` parameters.|
+| [Date](https://github.com/SQLSith/TestDataGenerator/wiki/Dates) | Generates date values generated within a range specified through the `@MinDate` and `@MaxDate` parameters.|
 | Decimal | Generates decimal values generated within a range specified through the `@MinValue` and `@MaxValue` parameters, and with up to 10 decimal places as specified through the `@decimalPlaces` parameters.|
 | Forename | Generates forename values based on the table `[Reference].[Forename]`. |
 | Letter | Generates uppercase letters. |
