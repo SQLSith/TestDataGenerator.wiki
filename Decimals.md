@@ -59,7 +59,7 @@ This procedure will return up to 10000 random decimal values. This procedure has
 | @MinDate| date| 0.01|
 | @MaxDate| date| 99.99|
 | @decimalPlaces | tinyint| 2 |
-| @Date| date| None |
+| @QuantityRequired | smallint | 100 |
 
 
 
