@@ -9,7 +9,7 @@ Bulk procedures described below generate values based on the values in **[Refere
 
 ### [SingleValue].[ufn_Get_Date]
 
-This function will return a random colour value. As a function; this method can be used to easily assign a value to an variable, or to update a field on a table. 
+This function will return a random date value. As a function; this method can be used to easily assign a value to an variable, or to update a field on a table. 
 
 This function has the following input parameters:
 
