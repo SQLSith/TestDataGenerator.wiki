@@ -70,7 +70,7 @@ exec	[BulkValue].[usp_Get_Colour] 100
 
 ### [BulkFountain].[usp_Get_Colour]
 
-This procedure will return up to 10000 colour values.  This method, whilst not strictly random, ensures that values are evenly over time. This procedure has the following input parameter:
+This procedure will return up to 10000 colour values.  This method, whilst not strictly random, ensures that values are allocated evenly over time. This procedure has the following input parameter:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
