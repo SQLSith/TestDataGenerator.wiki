@@ -31,7 +31,7 @@ Select @Date = [SingleValue].[ufn_Get_Date] ('2020-01-01','2020-12-31')
 
 ### [SingleValue].[usp_Get_Date]
 
-This procedure will return a random colour value. The generated value is returned via the output parameter @Date, can be captured in a variable, or passed back to a calling application.
+This procedure will return a random date value. The generated value is returned via the output parameter @Date, and so can be captured in a variable or passed back to a calling application.
 
 | Parameter| Data Type | Default Value | Direction |
 | --- | --- | --- | --- |
