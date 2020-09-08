@@ -42,7 +42,7 @@ Select	@PostArea,
 
 ### [BulkValue].[usp_Get_PostArea]
 
-This procedure will return up to 10000 random set of UK post area code and name values. This procedure has the following input parameter:
+This procedure will return up to 10000 random sets of UK post area code and name values. This procedure has the following input parameter:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ exec	[BulkValue].[usp_Get_PostArea] 100
 
 ### [BulkFountain].[usp_Get_PostArea]
 
-This procedure will return up to 10000 PostArea values.  This method, whilst not strictly random, ensures that values are allocated evenly over time. This procedure has the following input parameter:
+This procedure will return up to 10000 sets of UK post area code and name values.  This method, whilst not strictly random, ensures that values are allocated evenly over time. This procedure has the following input parameter:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
