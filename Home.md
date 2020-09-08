@@ -25,7 +25,7 @@ The following data items are included in the current build:
 | [Number](https://github.com/SQLSith/TestDataGenerator/wiki/Numbers) | Generates integer values within a range specified through the `@MinValue` and `@MaxValue` parameters. |
 | [Phone Number](https://github.com/SQLSith/TestDataGenerator/wiki/Phone-Numbers) | Generates UK type phone numbers in a number of common formats. |
 | [Post Area](https://github.com/SQLSith/TestDataGenerator/wiki/Post-Areas) | Generates values for UK post area and post area names, and are intended for constructing postcode and address data. An example of this can be found in `[Composite].[usp_Get_Address]` |
-| Product | Generates product name values based on table `[Reference].[Product]` |
+| [Product](https://github.com/SQLSith/TestDataGenerator/wiki/Products) | Generates product name values based on table `[Reference].[Product]` |
 | Size | Generates product size values based on the table `[Reference].[Size]` |
 | Street | Generates a street name value based on the table `[Reference].[Street]` |
 | Surname | Generates a surname value based on the table `[Reference].[Surname]` |
