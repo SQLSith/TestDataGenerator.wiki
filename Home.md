@@ -23,7 +23,7 @@ The following data items are included in the current build:
 | [Forename](https://github.com/SQLSith/TestDataGenerator/wiki/Forenames) | Generates forename values based on the table `[Reference].[Forename]`. |
 | [Letter](https://github.com/SQLSith/TestDataGenerator/wiki/Letters) | Generates uppercase letters. |
 | [Number](https://github.com/SQLSith/TestDataGenerator/wiki/Numbers) | Generates integer values within a range specified through the `@MinValue` and `@MaxValue` parameters. |
-| Phone Number | Generates UK type phone numbers in a number of common formats. |
+| [Phone Number](https://github.com/SQLSith/TestDataGenerator/wiki/Phone-Numbers) | Generates UK type phone numbers in a number of common formats. |
 | Post Area | Generates values for UK post area and post area names, and are intended for constructing postcode and address data. An example of this can be found in `[Composite].[usp_Get_Address]` |
 | Product | Generates product name values based on table `[Reference].[Product]` |
 | Size | Generates product size values based on the table `[Reference].[Size]` |
