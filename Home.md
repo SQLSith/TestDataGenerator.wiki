@@ -27,6 +27,6 @@ The following data items are included in the current build:
 | [Post Area](https://github.com/SQLSith/TestDataGenerator/wiki/Post-Areas) | Generates values for UK post area and post area names, and are intended for constructing postcode and address data. An example of this can be found in `[Composite].[usp_Get_Address]` |
 | [Product](https://github.com/SQLSith/TestDataGenerator/wiki/Products) | Generates product name values based on table `[Reference].[Product]` |
 | Size | Generates product size values based on the table `[Reference].[Size]` |
-| Street | Generates a street name value based on the table `[Reference].[Street]` |
+| [Street](https://github.com/SQLSith/TestDataGenerator/wiki/Street-Names) | Generates a street name value based on the table `[Reference].[Street]` |
 | Surname | Generates a surname value based on the table `[Reference].[Surname]` |
 
