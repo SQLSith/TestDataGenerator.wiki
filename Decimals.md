@@ -15,9 +15,9 @@ This function has the following input parameters:
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
-| @MinDate| date| 0.01 |
-| @MaxDate| date| 99.99 |
-| @decimalPlaces | tinyint| 2 |
+| @MinValue | decimal(18, 10) | None|
+| @MaxValue| decimal(18, 10) | None |
+| @decimalPlaces | tinyint| None |
 
 Example usages:
 ```
@@ -56,8 +56,8 @@ This procedure will return up to 10000 random decimal values. This procedure has
 
 | Parameter| Data Type | Default Value |
 | --- | --- | --- |
-| @MinDate| date| 0.01|
-| @MaxDate| date| 99.99|
+| @MinValue | decimal(18,10) | 0.01|
+| @MaxValue | decimal(18,10)| 99.99|
 | @decimalPlaces | tinyint| 2 |
 | @QuantityRequired | smallint | 100 |
 
