@@ -42,7 +42,12 @@ Select	@PhoneNumber
 
 ### [BulkValue].[usp_Get_PhoneNumber]
 
-This procedure will return up to 10000 random phone number values. 
+This procedure will return up to 10000 random phone number values. This procedure has the following input parameter:
+
+| Parameter| Data Type | Default Value |
+| --- | --- | --- |
+| @QuantityRequired | smallint | None|
+
 
 A recordset with the following structure is returned:
 
